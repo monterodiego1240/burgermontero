@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Montero - Las Mejores Hamburguesas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text"><span class="color-naranja">Burger</span>Montero</span>
+            </div>
+            
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>¡Burger Montero!</h1>
+                    <h2>Explosión de Sabor en Cada Mordisco</h2>
+                    <p>Las hamburguesas más jugosas y con los ingredientes más frescos. ¡Tu paladar te lo agradecerá!</p>
+                    <a href="#menu" class="btn btn-primary animate-bounce">Ver Nuestro Menú</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/burguer flotante.jpg" alt="Hamburguesa Gigante">
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-image">
+                    <img src="images/chef burguer.jpg" alt="Chef preparando hamburguesa">
+                </div>
+                <div class="about-content">
+                    <h2>Nuestra Historia</h2>
+                    <h3>Pasión por las Hamburguesas Artesanales</h3>
+                    <p>En Burger Montero, creemos que una hamburguesa no es solo comida, ¡es una experiencia! Seleccionamos los mejores cortes de carne y horneamos nuestro pan a diario.</p>
+                    <p>Ven y descubre por qué somos la hamburguesería favorita de la ciudad.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section">
+            <div class="container">
+                <h2>Nuestro Menú Estelar</h2>
+                <div class="menu-grid">
+                    <div class="menu-item animate-float">
+                        <img src="images/clasica.jpg" alt="Hamburguesa Clásica">
+                        <h3>La Clásica</h3>
+                        <p>Carne 100% vacuno, queso cheddar, lechuga, tomate, cebolla.</p>
+                        <span class="price">$10.99</span>
+                    </div>
+                    <div class="menu-item animate-float delay-1">
+                         <img src="images/jalapeño.jpg" alt="Hamburguesa Picante"> 
+                        <h3>Fuego Diablo</h3>
+                        <p>Doble carne, jalapeños, queso pepper jack y salsa chipotle.</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                    <div class="menu-item animate-float delay-2">
+                         <img src="images/vegetariana.jpg" alt="Hamburguesa Vegetariana">
+                        <h3>Jardín Secreto</h3>
+                        <p>Hamburguesa de lentejas, aguacate y mayonesa vegana.</p>
+                        <span class="price">$11.50</span>
+                    </div>
+                    <div class="menu-item animate-float delay-3">
+                         <img src="images/extra queso.jpg" alt="Hamburguesa Queso">
+                        <h3>Doble Queso</h3>
+                        <p>Dos capas de carne, cuatro quesos fundidos y salsa BBQ.</p>
+                        <span class="price">$13.50</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>¡Contáctanos!</h2>
+                <div class="contact-grid">
+                    <div class="contact-form animate-slide-left">
+                        <h3>Envíanos un Mensaje</h3>
+                        <form action="#" method="POST">
+                            <input type="text" name="name" placeholder="Tu Nombre" required>
+                            <input type="email" name="email" placeholder="Tu Email" required>
+                            <textarea name="message" placeholder="Tu Mensaje" rows="5" required></textarea>
+                            <button type="submit" class="btn btn-primary animate-pulse">Enviar Mensaje</button>
+                        </form>
+                    </div>
+                    <div class="contact-info animate-slide-right">
+                        <h3>Encuéntranos Aquí</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> Calle Ficticia 123, Ciudad</p>
+                        <p><i class="fas fa-phone"></i> +52 123 456 789</p>
+                        <p><i class="fas fa-envelope"></i> info@burgermontero.com</p>
+                        
+                        <h3 style="margin-top: 30px;">Síguenos:</h3>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>© 2025 Burger Montero. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/1234567890?text=Hola!%20Quiero%20hacer%20una%20orden." class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // SCRIPT CORREGIDO PARA MENÚ MÓVIL
+        const navToggle = document.querySelector('.nav-toggle');
+        const mainNav = document.querySelector('.main-nav');
+
+        navToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
